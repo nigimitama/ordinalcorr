@@ -2,11 +2,13 @@
 ordinalcorr - correlation coefficients for ordinal-scale variables
 """
 
-__version__ = "0.6.1"
+from importlib.metadata import version
 
 from ordinalcorr.polytomous import polychoric, polyserial
 from ordinalcorr.dichotomous import biserial, point_biserial, tetrachoric
 from ordinalcorr.corrmatrix import hetcor
+
+__version__ = version("ordinalcorr")
 
 __all__ = [
     "polychoric",
