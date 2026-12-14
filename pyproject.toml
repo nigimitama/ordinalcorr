@@ -60,3 +60,7 @@ typecheck = [
     "pandas-stubs",
     "scipy-stubs",
 ]
+
+[tool.uv.dependency-groups]
+# Patched pillow, soupsieve and tornado releases do not support older Pythons.
+docs = { requires-python = ">=3.11.5" }
